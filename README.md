@@ -64,13 +64,6 @@ Senior Odoo Techno-Functional Consultant and Technical Lead with **8+ years of e
 
 ---
 
-### 📂 Open-Source Sample Modules *(Pinned Below)*
-To demonstrate my coding standards, ORM patterns, and OWL architecture, check out my standalone sample modules pinned below:
-1. **`mrp_dynamic_measurement_bom`** — Dynamic BOM consumption calculation based on custom dimensional/width rules.
-2. **`odoo_external_api_webhook_sync`** — Secure token-authenticated REST webhook handler with request logging and retry logic.
-3. **`owl_workorder_quick_console`** — Lightweight OWL component dashboard for rapid shop-floor work order filtering and completion.
-
----
 
 ### 📫 Let's Connect
 * **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/falgunichaudhari27/)
